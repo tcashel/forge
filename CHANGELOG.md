@@ -4,6 +4,12 @@ This file records user-visible changes to Forge.
 
 ## [Unreleased]
 
+### Security
+
+- `install.sh` downloads only over HTTPS, redirects included, with TLS 1.2 as
+  the floor, so a mistyped or downgraded `FORGE_RELEASES_URL` fails instead of
+  fetching the archive and `SHA256SUMS` in plaintext.
+
 ## [0.9.2] - 2026-09-14
 
 ### Fixed
