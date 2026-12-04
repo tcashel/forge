@@ -184,9 +184,9 @@ else
     ARCHIVE=$WORK_DIR/$ASSET
     SUMS=$WORK_DIR/SHA256SUMS
     base_url=$RELEASES_URL/$RELEASE_PATH
-    curl -fL --retry 3 --connect-timeout 15 -o "$SUMS" "$base_url/SHA256SUMS" \
+    curl -fL --proto =https --tlsv1.2 --retry 3 --connect-timeout 15 -o "$SUMS" "$base_url/SHA256SUMS" \
         || die "could not download SHA256SUMS"
-    curl -fL --retry 3 --connect-timeout 15 -o "$ARCHIVE" "$base_url/$ASSET" \
+    curl -fL --proto =https --tlsv1.2 --retry 3 --connect-timeout 15 -o "$ARCHIVE" "$base_url/$ASSET" \
         || die "could not download $ASSET"
     archive_base=$ASSET
 fi
