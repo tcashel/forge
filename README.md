@@ -1,5 +1,7 @@
 # Forge
 
+> **No longer maintained.** This repository is archived and read-only. It stays up for reference; there will be no further releases, fixes or security updates.
+
 [![codecov](https://codecov.io/gh/tcashel/forge/branch/main/graph/badge.svg)](https://codecov.io/gh/tcashel/forge)
 
 > Plan. Run. Review. Ship. Don't watch.
